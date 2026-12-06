@@ -132,7 +132,9 @@ class WPUM_Blocks
         if (!empty($attrs['wpum_restrict_state']) && 'out' === $attrs['wpum_restrict_state'] && is_user_logged_in()) {
             return \true;
         }
-        if (!isset($attrs['wpum_restrict_type'])) {
+        // Logged in and logged out restrictions are checked above. A block whose type is
+        // left at, or saved as, the default state type is otherwise open to everyone.
+        if (empty($attrs['wpum_restrict_type']) || 'wpum_restrict_type_state' === $attrs['wpum_restrict_type']) {
             return \false;
         }
         if ('wpum_restrict_type_role' === $attrs['wpum_restrict_type']) {
