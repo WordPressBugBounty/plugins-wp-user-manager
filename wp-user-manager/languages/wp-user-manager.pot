@@ -2,9 +2,9 @@
 # This file is distributed under the GPLv3+.
 msgid ""
 msgstr ""
-"Project-Id-Version: WP User Manager 2.10.11\n"
+"Project-Id-Version: WP User Manager 2.10.12\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-user-manager\n"
-"POT-Creation-Date: 2026-12-13 18:47:36+00:00\n"
+"POT-Creation-Date: 2026-12-17 08:09:21+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -174,7 +174,7 @@ msgstr ""
 msgid "%s is invalid"
 msgstr ""
 
-#: includes/abstracts/class-wpum-form.php:372 includes/functions.php:696
+#: includes/abstracts/class-wpum-form.php:372 includes/functions.php:762
 #. translators: %1s$ field label %2$s file extension %3$s allowed extensions
 #. translators: %1$s: file label %2$s: file type  %3$s: allowed types
 msgid "\"%1$s\" (filetype %2$s) needs to be one of the following file types: %3$s"
@@ -292,7 +292,7 @@ msgstr ""
 #: includes/filters.php:45
 #: includes/forms/class-wpum-registration-forms-editor.php:157
 #: includes/forms/class-wpum-registration-forms-editor.php:563
-#: includes/functions.php:821
+#: includes/functions.php:889
 #: includes/integrations/elementor/widgets/class-wpum-elementor-widget.php:74
 #: vendor/wp-user-manager/wpum-blocks/includes/classes/Blocks/AccountPage.php:32
 #: vendor/wp-user-manager/wpum-blocks/includes/classes/Blocks/GroupDirectory.php:33
@@ -322,7 +322,7 @@ msgstr ""
 msgid "This nickname is already in use by someone else. Nicknames must be unique."
 msgstr ""
 
-#: includes/actions.php:423 includes/functions.php:829
+#: includes/actions.php:423 includes/functions.php:897
 #: templates/profile-card.php:44
 msgid "View Profile"
 msgstr ""
@@ -348,7 +348,7 @@ msgid "You must be logged in to access this site."
 msgstr ""
 
 #: includes/actions.php:901 includes/forms/class-wpum-form-privacy.php:77
-#: includes/functions.php:844
+#: includes/functions.php:912
 msgid "Profile Privacy"
 msgstr ""
 
@@ -2415,7 +2415,7 @@ msgstr ""
 
 #: includes/fields/types/class-wpum-field-password.php:35
 #: includes/forms/class-wpum-form-login.php:104
-#: includes/forms/class-wpum-form-password.php:99 includes/functions.php:825
+#: includes/forms/class-wpum-form-password.php:99 includes/functions.php:893
 msgid "Password"
 msgstr ""
 
@@ -2788,12 +2788,12 @@ msgid ""
 "least the email field. <a href=\"%1$s\">%2$s</a>"
 msgstr ""
 
-#: includes/forms/class-wpum-form-registration.php:519
+#: includes/forms/class-wpum-form-registration.php:523
 #: includes/shortcodes/shortcodes.php:219
 msgid "Registrations are currently disabled."
 msgstr ""
 
-#: includes/forms/class-wpum-form-registration.php:524
+#: includes/forms/class-wpum-form-registration.php:528
 msgid "Invalid input."
 msgstr ""
 
@@ -2994,30 +2994,30 @@ msgstr ""
 msgid "The page could not be saved."
 msgstr ""
 
-#: includes/functions.php:690
+#: includes/functions.php:756
 msgid "Sorry, you are not allowed to upload this file type."
 msgstr ""
 
-#: includes/functions.php:699
+#: includes/functions.php:765
 #. translators: %s: allowed file types
 msgid "Uploaded files need to be one of the following file types: %s"
 msgstr ""
 
-#: includes/functions.php:833 includes/shortcodes/shortcodes.php:147
+#: includes/functions.php:901 includes/shortcodes/shortcodes.php:147
 #: templates/profile-card.php:47 templates/user-overview.php:43
 #: vendor/wp-user-manager/wpum-blocks/includes/classes/Blocks/LogoutLink.php:50
 msgid "Logout"
 msgstr ""
 
-#: includes/functions.php:1103
+#: includes/functions.php:1171
 msgid "About"
 msgstr ""
 
-#: includes/functions.php:1107
+#: includes/functions.php:1175
 msgid "Posts"
 msgstr ""
 
-#: includes/functions.php:1111
+#: includes/functions.php:1179
 msgid "Comments"
 msgstr ""
 
@@ -4981,27 +4981,27 @@ msgctxt "Post Type Singular Name"
 msgid "Directory"
 msgstr ""
 
-#: includes/functions.php:894
+#: includes/functions.php:962
 msgctxt "Permalink structure"
 msgid "Display user ID"
 msgstr ""
 
-#: includes/functions.php:899
+#: includes/functions.php:967
 msgctxt "Permalink structure"
 msgid "Display username"
 msgstr ""
 
-#: includes/functions.php:904
+#: includes/functions.php:972
 msgctxt "Permalink structure"
 msgid "Display nickname"
 msgstr ""
 
-#: includes/functions.php:900
+#: includes/functions.php:968
 msgctxt "Example of permalink setting"
 msgid "username"
 msgstr ""
 
-#: includes/functions.php:905
+#: includes/functions.php:973
 msgctxt "Example of permalink setting"
 msgid "nickname"
 msgstr ""
