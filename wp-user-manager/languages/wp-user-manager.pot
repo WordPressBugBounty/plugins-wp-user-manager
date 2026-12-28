@@ -3,9 +3,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WP User Manager - Registration Form, Login Form, User "
-"Profile Builder & Member Directory 2.10.13\n"
+"Profile Builder & Member Directory 2.10.14\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-user-manager\n"
-"POT-Creation-Date: 2026-12-19 14:07:48+00:00\n"
+"POT-Creation-Date: 2026-12-28 09:47:34+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -160,52 +160,52 @@ msgstr ""
 msgid "Default Value"
 msgstr ""
 
-#: includes/abstracts/class-wpum-form.php:337
+#: includes/abstracts/class-wpum-form.php:341
 #. translators: %s field label
 msgid "%s is a required field"
 msgstr ""
 
-#: includes/abstracts/class-wpum-form.php:341
+#: includes/abstracts/class-wpum-form.php:345
 #. translators: %1s$ field label %2$d max length of characters
 msgid "%1$s must not exceed %2$d characters"
 msgstr ""
 
-#: includes/abstracts/class-wpum-form.php:352
+#: includes/abstracts/class-wpum-form.php:356
 #. translators: %s field label
 msgid "%s is invalid"
 msgstr ""
 
-#: includes/abstracts/class-wpum-form.php:372 includes/functions.php:762
+#: includes/abstracts/class-wpum-form.php:383 includes/functions.php:762
 #. translators: %1s$ field label %2$s file extension %3$s allowed extensions
 #. translators: %1$s: file label %2$s: file type  %3$s: allowed types
 msgid "\"%1$s\" (filetype %2$s) needs to be one of the following file types: %3$s"
 msgstr ""
 
-#: includes/abstracts/class-wpum-form.php:402
+#: includes/abstracts/class-wpum-form.php:413
 msgid "1 uppercase letter"
 msgstr ""
 
-#: includes/abstracts/class-wpum-form.php:406
+#: includes/abstracts/class-wpum-form.php:417
 msgid "1 letter"
 msgstr ""
 
-#: includes/abstracts/class-wpum-form.php:410
+#: includes/abstracts/class-wpum-form.php:421
 msgid "1 number"
 msgstr ""
 
-#: includes/abstracts/class-wpum-form.php:414
+#: includes/abstracts/class-wpum-form.php:425
 msgid "1 special character"
 msgstr ""
 
-#: includes/abstracts/class-wpum-form.php:418
+#: includes/abstracts/class-wpum-form.php:429
 msgid "and contain at least"
 msgstr ""
 
-#: includes/abstracts/class-wpum-form.php:418
+#: includes/abstracts/class-wpum-form.php:429
 msgid " and "
 msgstr ""
 
-#: includes/abstracts/class-wpum-form.php:422
+#: includes/abstracts/class-wpum-form.php:433
 #. translators: %s min length of characters
 msgid "Password must be at least %s characters long"
 msgstr ""
@@ -348,38 +348,38 @@ msgstr ""
 msgid "You must be logged in to access this site."
 msgstr ""
 
-#: includes/actions.php:901 includes/forms/class-wpum-form-privacy.php:77
+#: includes/actions.php:925 includes/forms/class-wpum-form-privacy.php:77
 #: includes/functions.php:912
 msgid "Profile Privacy"
 msgstr ""
 
-#: includes/actions.php:903
+#: includes/actions.php:927
 msgid "Hide profile from guests"
 msgstr ""
 
-#: includes/actions.php:904
+#: includes/actions.php:928
 msgid "Hide this profile from guests. Overrides the global profile options."
 msgstr ""
 
-#: includes/actions.php:905
+#: includes/actions.php:929
 msgid "Hide profile from members"
 msgstr ""
 
-#: includes/actions.php:906
+#: includes/actions.php:930
 msgid "Hide this profile from members. Overrides the global profile options."
 msgstr ""
 
-#: includes/actions.php:944
+#: includes/actions.php:968
 #: includes/directories/class-wpum-directories-editor.php:311
 #: includes/fields/types/class-wpum-field-userrole.php:72
 msgid "User Roles"
 msgstr ""
 
-#: includes/actions.php:951
+#: includes/actions.php:975
 msgid "Select one or more roles for this user."
 msgstr ""
 
-#: includes/actions.php:1573 includes/shortcodes/shortcodes.php:199
+#: includes/actions.php:1597 includes/shortcodes/shortcodes.php:199
 msgid ""
 "Registration complete. We have sent you a confirmation email with your "
 "details."
@@ -394,6 +394,29 @@ msgstr ""
 msgid ""
 "Integrate your ACF fields with WP&nbsp;User Manager with the <a href=\"%s\" "
 "target=\"_blank\">ACF addon</a>."
+msgstr ""
+
+#: includes/admin/class-wpum-addon-wpml.php:154
+#. translators: %s URL of the Plugins screen
+msgid ""
+"<strong>WP User Manager:</strong> WPML is active. To translate custom "
+"fields, emails, and the account and profile pages, <a href=\"%s\">activate "
+"the WP User Manager WPML add-on</a>."
+msgstr ""
+
+#: includes/admin/class-wpum-addon-wpml.php:160
+#. translators: %s URL of the WPML add-on page
+msgid ""
+"<strong>WP User Manager:</strong> WPML is active. To translate custom "
+"fields, emails, and the account and profile pages, you need the <a "
+"href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">WP User Manager "
+"WPML add-on</a>."
+msgstr ""
+
+#: includes/admin/class-wpum-addon-wpml.php:166
+msgid ""
+"The add-on also needs the WPML String Translation and WPML Translation "
+"Management plugins."
 msgstr ""
 
 #: includes/admin/class-wpum-addons-page.php:101
@@ -455,29 +478,29 @@ msgid ""
 "href=\"%s\">admin panel.</a>"
 msgstr ""
 
-#: includes/admin/class-wpum-avatars.php:54
+#: includes/admin/class-wpum-avatars.php:58
 msgid "Set with by WP User Manager."
 msgstr ""
 
-#: includes/admin/class-wpum-avatars.php:54
+#: includes/admin/class-wpum-avatars.php:58
 #: includes/roles/class-wpum-roles-editor.php:139
 msgid "Edit"
 msgstr ""
 
-#: includes/admin/class-wpum-avatars.php:120
-#: includes/fields/class-wpum-field.php:386
+#: includes/admin/class-wpum-avatars.php:124
+#: includes/fields/class-wpum-field.php:389
 msgid "Avatar"
 msgstr ""
 
-#: includes/admin/class-wpum-avatars.php:124
+#: includes/admin/class-wpum-avatars.php:128
 msgid "Custom user avatar"
 msgstr ""
 
-#: includes/admin/class-wpum-avatars.php:136
+#: includes/admin/class-wpum-avatars.php:140
 msgid "Cover"
 msgstr ""
 
-#: includes/admin/class-wpum-avatars.php:140
+#: includes/admin/class-wpum-avatars.php:144
 msgid "Custom profile cover image"
 msgstr ""
 
@@ -650,7 +673,7 @@ msgstr ""
 #: includes/admin/class-wpum-newsletter.php:218
 #: includes/directories/class-wpum-directories-editor.php:224
 #: includes/directories/wpum-directories-functions.php:25
-#: includes/fields/class-wpum-field.php:368
+#: includes/fields/class-wpum-field.php:371
 msgid "First name"
 msgstr ""
 
@@ -1239,20 +1262,20 @@ msgid ""
 "than \"default\" for profiles to work."
 msgstr ""
 
-#: includes/admin/class-wpum-plugin-updates.php:275
+#: includes/admin/class-wpum-plugin-updates.php:301
 msgid "Upgrade database"
 msgstr ""
 
-#: includes/admin/class-wpum-plugin-updates.php:370
+#: includes/admin/class-wpum-plugin-updates.php:396
 #: includes/fields/wpum-fields-functions.php:25
 msgid "Primary fields"
 msgstr ""
 
-#: includes/admin/class-wpum-plugin-updates.php:646 includes/install.php:141
+#: includes/admin/class-wpum-plugin-updates.php:672 includes/install.php:141
 msgid "Default registration form"
 msgstr ""
 
-#: includes/admin/class-wpum-plugin-updates.php:773
+#: includes/admin/class-wpum-plugin-updates.php:799
 #. translators: %s wp-admin URL
 msgid "Database upgrade completed. <a href=\"%s\">Go back to your admin panel.</a>"
 msgstr ""
@@ -1322,12 +1345,12 @@ msgstr ""
 msgid "Read more"
 msgstr ""
 
-#: includes/class-wp-user-manager.php:531
-#: includes/class-wp-user-manager.php:543
+#: includes/class-wp-user-manager.php:532
+#: includes/class-wp-user-manager.php:544
 msgid "Cheatin&#8217; huh?"
 msgstr ""
 
-#: includes/class-wp-user-manager.php:639
+#: includes/class-wp-user-manager.php:640
 #. translators: %s: comma separated list of PHP extension names
 msgid ""
 "WP User Manager needs these PHP extensions, which are not enabled on this "
@@ -1572,7 +1595,7 @@ msgstr ""
 
 #: includes/directories/class-wpum-directories-editor.php:271
 #: includes/emails/class-wpum-emails-list.php:94
-#: includes/fields/class-wpum-field.php:383
+#: includes/fields/class-wpum-field.php:386
 msgid "Description"
 msgstr ""
 
@@ -1828,111 +1851,111 @@ msgstr ""
 msgid "Test email"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:179
+#: includes/emails/class-wpum-emails.php:182
 msgid "Default Template"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:180
+#: includes/emails/class-wpum-emails.php:183
 msgid "No template, plain text only"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:262
+#: includes/emails/class-wpum-emails.php:265
 msgid ""
 "You cannot send emails with WPUM_Emails until init/admin_init has been "
 "reached"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:358
+#: includes/emails/class-wpum-emails.php:361
 msgid "Website name"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:359
+#: includes/emails/class-wpum-emails.php:362
 msgid "Display the name of the website."
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:364
+#: includes/emails/class-wpum-emails.php:367
 msgid "Website URL"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:365
+#: includes/emails/class-wpum-emails.php:368
 msgid "The website url."
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:370
-#: includes/fields/class-wpum-field.php:359
+#: includes/emails/class-wpum-emails.php:373
+#: includes/fields/class-wpum-field.php:362
 #: includes/forms/class-wpum-form-password-recovery.php:105
 #: includes/functions.php:294
 msgid "Username"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:371
+#: includes/emails/class-wpum-emails.php:374
 msgid "Display the user's username."
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:376
-#: includes/fields/class-wpum-field.php:362
+#: includes/emails/class-wpum-emails.php:379
+#: includes/fields/class-wpum-field.php:365
 msgid "User email"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:377
+#: includes/emails/class-wpum-emails.php:380
 msgid "Display the user's email."
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:382
+#: includes/emails/class-wpum-emails.php:385
 msgid "User first name"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:383
+#: includes/emails/class-wpum-emails.php:386
 msgid "Display the user's first name."
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:388
+#: includes/emails/class-wpum-emails.php:391
 msgid "User last name"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:389
+#: includes/emails/class-wpum-emails.php:392
 msgid "Display the user's last name."
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:394
+#: includes/emails/class-wpum-emails.php:397
 msgid "Plain text password"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:395
+#: includes/emails/class-wpum-emails.php:398
 msgid "Display the password randomly generated at signup."
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:400
+#: includes/emails/class-wpum-emails.php:403
 msgid "Login page url"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:401
+#: includes/emails/class-wpum-emails.php:404
 msgid "Display the login page url as plain text, e.g. for use in a link or button."
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:406
+#: includes/emails/class-wpum-emails.php:409
 msgid "Login page link"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:407
+#: includes/emails/class-wpum-emails.php:410
 msgid "Display a link to the login page."
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:412
+#: includes/emails/class-wpum-emails.php:415
 msgid "Password recovery url"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:413
+#: includes/emails/class-wpum-emails.php:416
 msgid ""
 "Display the password recovery url as plain text, e.g. for use in a link or "
 "button."
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:418
+#: includes/emails/class-wpum-emails.php:421
 msgid "Password recovery link"
 msgstr ""
 
-#: includes/emails/class-wpum-emails.php:419
+#: includes/emails/class-wpum-emails.php:422
 msgid "Display a link to the password recovery page."
 msgstr ""
 
@@ -1985,34 +2008,34 @@ msgid "Email address of the requested user."
 msgstr ""
 
 #: includes/fields/class-wpum-field-group.php:119
-#: includes/fields/class-wpum-field.php:186
+#: includes/fields/class-wpum-field.php:189
 #: includes/forms/class-wpum-registration-form.php:108
 #. translators: property name
 #. translators: %s field property name
 msgid "Can't get property %s"
 msgstr ""
 
-#: includes/fields/class-wpum-field.php:365
+#: includes/fields/class-wpum-field.php:368
 msgid "User password"
 msgstr ""
 
-#: includes/fields/class-wpum-field.php:371
+#: includes/fields/class-wpum-field.php:374
 msgid "Last name"
 msgstr ""
 
-#: includes/fields/class-wpum-field.php:374
+#: includes/fields/class-wpum-field.php:377
 msgid "Nickname"
 msgstr ""
 
-#: includes/fields/class-wpum-field.php:377
+#: includes/fields/class-wpum-field.php:380
 msgid "Display name"
 msgstr ""
 
-#: includes/fields/class-wpum-field.php:380
+#: includes/fields/class-wpum-field.php:383
 msgid "Website"
 msgstr ""
 
-#: includes/fields/class-wpum-field.php:389
+#: includes/fields/class-wpum-field.php:392
 msgid "Cover Image"
 msgstr ""
 
@@ -2372,7 +2395,7 @@ msgstr ""
 msgid "Comma Separated List of allowed file types, (i.e. jpg, jpeg, gif, png, pdf)"
 msgstr ""
 
-#: includes/fields/types/class-wpum-field-file.php:132
+#: includes/fields/types/class-wpum-field-file.php:130
 #: includes/fields/types/class-wpum-field-repeater.php:306
 #. translators: %s field label
 #. translators: %s field name
@@ -2781,7 +2804,11 @@ msgid ""
 "target=\"_blank\">terms & conditions</a>."
 msgstr ""
 
-#: includes/forms/class-wpum-form-registration.php:404
+#: includes/forms/class-wpum-form-registration.php:390
+msgid "Please accept the terms and conditions to register."
+msgstr ""
+
+#: includes/forms/class-wpum-form-registration.php:405
 #. translators: %1$s privacy page URL %2$s blog name
 msgid ""
 "I have read and accept the <a href=\"%1$s\" target=\"_blank\">privacy "
@@ -2789,7 +2816,11 @@ msgid ""
 "through this form."
 msgstr ""
 
-#: includes/forms/class-wpum-form-registration.php:488
+#: includes/forms/class-wpum-form-registration.php:407
+msgid "Please accept the privacy policy to register."
+msgstr ""
+
+#: includes/forms/class-wpum-form-registration.php:490
 #. translators: %1$s admin url %2$s admin url
 msgid ""
 "The registration form cannot be used because either a username or email "
@@ -2797,12 +2828,12 @@ msgid ""
 "least the email field. <a href=\"%1$s\">%2$s</a>"
 msgstr ""
 
-#: includes/forms/class-wpum-form-registration.php:524
+#: includes/forms/class-wpum-form-registration.php:526
 #: includes/shortcodes/shortcodes.php:219
 msgid "Registrations are currently disabled."
 msgstr ""
 
-#: includes/forms/class-wpum-form-registration.php:529
+#: includes/forms/class-wpum-form-registration.php:531
 msgid "Invalid input."
 msgstr ""
 
@@ -3250,59 +3281,59 @@ msgstr ""
 msgid "Please complete your payment to access this site."
 msgstr ""
 
-#: includes/integrations/stripe/Account.php:299
-#: includes/integrations/stripe/Account.php:314
+#: includes/integrations/stripe/Account.php:305
+#: includes/integrations/stripe/Account.php:320
 msgid "Billing"
 msgstr ""
 
-#: includes/integrations/stripe/Account.php:328
+#: includes/integrations/stripe/Account.php:334
 msgid ""
 "Your subscription has been changed to a plan that isn't available for your "
 "account. Use Manage Billing to switch back to your plan."
 msgstr ""
 
-#: includes/integrations/stripe/Account.php:332
+#: includes/integrations/stripe/Account.php:338
 msgid "An active subscription is required."
 msgstr ""
 
-#: includes/integrations/stripe/Account.php:338
+#: includes/integrations/stripe/Account.php:344
 msgid "Payment is required for access to the site."
 msgstr ""
 
-#: includes/integrations/stripe/Account.php:345
+#: includes/integrations/stripe/Account.php:351
 #. translators: %s the datetime the subscription will cancel.
 msgid "Your plan will be canceled on <strong>%s</strong>."
 msgstr ""
 
-#: includes/integrations/stripe/Account.php:465
-#: includes/integrations/stripe/Account.php:498
+#: includes/integrations/stripe/Account.php:471
+#: includes/integrations/stripe/Account.php:504
 msgid "Unknown Error"
 msgstr ""
 
-#: includes/integrations/stripe/Account.php:471
+#: includes/integrations/stripe/Account.php:477
 msgid "No subscription"
 msgstr ""
 
-#: includes/integrations/stripe/Account.php:477
+#: includes/integrations/stripe/Account.php:483
 msgid "Error creating Stripe session"
 msgstr ""
 
-#: includes/integrations/stripe/Account.php:491
-#: includes/integrations/stripe/Account.php:505
+#: includes/integrations/stripe/Account.php:497
+#: includes/integrations/stripe/Account.php:511
 msgid "Unknown plan"
 msgstr ""
 
-#: includes/integrations/stripe/Account.php:509
+#: includes/integrations/stripe/Account.php:515
 #: includes/integrations/stripe/Registration.php:342
 msgid "This plan is no longer available. Please contact the site owner."
 msgstr ""
 
-#: includes/integrations/stripe/Account.php:519
+#: includes/integrations/stripe/Account.php:525
 #: includes/integrations/stripe/Registration.php:411
 msgid "There has been an issue when registering, please contact the site owner"
 msgstr ""
 
-#: includes/integrations/stripe/Account.php:567
+#: includes/integrations/stripe/Account.php:573
 msgid "Payment successfully completed."
 msgstr ""
 
