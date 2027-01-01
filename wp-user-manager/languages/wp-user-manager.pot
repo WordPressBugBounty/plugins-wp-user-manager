@@ -1,15 +1,15 @@
-# Copyright (C) 2026 WP User Manager
+# Copyright (C) 2027 WP User Manager
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
 "Project-Id-Version: WP User Manager - Registration Form, Login Form, User "
-"Profile Builder & Member Directory 2.10.15\n"
+"Profile Builder & Member Directory 2.10.16\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-user-manager\n"
-"POT-Creation-Date: 2026-12-31 13:07:33+00:00\n"
+"POT-Creation-Date: 2027-01-01 17:34:02+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: 2027-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: en\n"
@@ -344,42 +344,42 @@ msgstr ""
 msgid "The password reset email could not be sent."
 msgstr ""
 
-#: includes/actions.php:782
+#: includes/actions.php:806
 msgid "You must be logged in to access this site."
 msgstr ""
 
-#: includes/actions.php:960 includes/forms/class-wpum-form-privacy.php:77
+#: includes/actions.php:984 includes/forms/class-wpum-form-privacy.php:77
 #: includes/functions.php:977
 msgid "Profile Privacy"
 msgstr ""
 
-#: includes/actions.php:962
+#: includes/actions.php:986
 msgid "Hide profile from guests"
 msgstr ""
 
-#: includes/actions.php:963
+#: includes/actions.php:987
 msgid "Hide this profile from guests. Overrides the global profile options."
 msgstr ""
 
-#: includes/actions.php:964
+#: includes/actions.php:988
 msgid "Hide profile from members"
 msgstr ""
 
-#: includes/actions.php:965
+#: includes/actions.php:989
 msgid "Hide this profile from members. Overrides the global profile options."
 msgstr ""
 
-#: includes/actions.php:1003
+#: includes/actions.php:1027
 #: includes/directories/class-wpum-directories-editor.php:311
 #: includes/fields/types/class-wpum-field-userrole.php:72
 msgid "User Roles"
 msgstr ""
 
-#: includes/actions.php:1010
+#: includes/actions.php:1034
 msgid "Select one or more roles for this user."
 msgstr ""
 
-#: includes/actions.php:1678 includes/shortcodes/shortcodes.php:199
+#: includes/actions.php:1702 includes/shortcodes/shortcodes.php:199
 msgid ""
 "Registration complete. We have sent you a confirmation email with your "
 "details."
